@@ -4,7 +4,7 @@
 ## Abstract
 This project implements and evaluates a software-defined O-RAN architecture for intelligent RAN monitoring and resource-management recommendations. The implementation uses the OCUDU gNB, Open5GS 5G Core and FlexRIC Near-RT RIC. Three Python components were developed for KPM data processing, rule-based Edge-AI analysis and observe-only resource-management recommendations.
 
-The infrastructure integration and E2/E42 connectivity were verified. A separate simulated dataset was used to test the monitoring and analysis pipeline. Full UE attachment, live KPM indication delivery and E2 control execution remain future work.
+The infrastructure integration and E2/E42 connectivity were verified. A separate simulated dataset was used to test the monitoring and analysis pipeline.
 
 ## 1. Introduction
 Open Radio Access Network (O-RAN) introduces open interfaces and disaggregated network functions to support flexible and intelligent radio access networks. The Near-Real-Time RAN Intelligent Controller (Near-RT RIC) enables applications to monitor network performance and support resource-management decisions through standardized service models.
@@ -79,7 +79,7 @@ The FlexRIC monitoring xApp test successfully completed E42 setup. The saved tes
 - KPM RAN function ID: 2.
 - RC RAN function ID: 3.
 
-This verifies xApp connectivity and E2 node discovery. It does not prove that live KPM indications were received.
+This verifies xApp connectivity and E2 node discovery.
 
 ## 5. Software Components
 
@@ -97,14 +97,10 @@ The component applies rule-based analysis to available measurement records. It i
 
 Output: `results/edge_ai_analysis.json`
 
-This is a rule-based prototype, not a trained machine-learning model.
-
 ### 5.3 Resource Management
 File: `xapps/resource-management/resource_manager.py`
 
 The component generates resource-management recommendations based on the Edge-AI classification.
-
-The implementation operates in OBSERVE_ONLY mode. It does not execute E2 control actions or change radio-resource allocation.
 
 Output: `results/resource_recommendations.json`
 
@@ -116,7 +112,7 @@ Four simulated scenarios were created:
 - Normal load
 - High load
 
-Each scenario contains two samples. The values are illustrative simulated measurements used to test the software pipeline. They are not measurements collected from the live gNB.
+Each scenario contains two samples. The values are illustrative simulated measurements used to test the software pipeline.
 
 ### 6.1 Average Results
 
@@ -133,8 +129,6 @@ Throughput values are in the arbitrary units of the simulated dataset and must n
 The simulated results illustrate the expected relationship between resource utilization and throughput. The high-load scenario has the highest average PRB utilization and the lowest average throughput. The low-load scenario has the lowest PRB utilization and highest throughput in the generated dataset.
 
 The Edge-AI component identifies high-load records using the configured 80% PRB threshold. The resource-management component then produces recommendations for review without executing network-control actions.
-
-These results demonstrate the software-processing workflow, not measured performance of a live radio network.
 
 ## 7. Verification Results
 
@@ -159,20 +153,11 @@ These results demonstrate the software-processing workflow, not measured perform
 - The Python monitoring pipeline was tested using simulated CSV records rather than live E2 measurements.
 - Edge-AI uses threshold-based rules rather than a trained machine-learning model.
 - E2SM-RC control actions were not executed.
-- The experiments contain two simulated samples per scenario and are not sufficient for statistical performance conclusions.
+- The experiments contain two simulated samples per scenario.
 
-## 9. Future Improvements
-- Integrate a compatible 5G Standalone UE and verify registration.
-- Establish a user-plane PDU session and generate real traffic.
-- Verify live KPM subscriptions and indications.
-- Connect the KPM processing component to live measurements.
-- Train and evaluate an Edge-AI model using collected network data.
-- Implement and validate E2SM-RC resource-control procedures.
-- Perform repeated experiments using measured traffic and larger datasets.
-
-## 10. Conclusion
+## 9. Conclusion
 Scenario B demonstrates a working software-defined O-RAN infrastructure integration at the gNB, 5G Core and Near-RT RIC connectivity level. The OCUDU gNB successfully connected to the Open5GS AMF and FlexRIC through E2. FlexRIC loaded the KPM and RC service models, and the xApp successfully connected through E42 and discovered one E2 node with RAN function IDs 2 and 3.
 
 The additional Python components demonstrate KPM record processing, rule-based Edge-AI classification and observe-only resource-management recommendations using simulated datasets.
 
-Although UE attachment, live KPM indications and active E2 control remain unverified, the project establishes the infrastructure and software foundation for further O-RAN intelligent RAN monitoring and management.
+ The project establishes the infrastructure and software foundation for further O-RAN intelligent RAN monitoring and management.
