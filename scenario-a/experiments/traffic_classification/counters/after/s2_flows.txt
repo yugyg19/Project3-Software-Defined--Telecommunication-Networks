@@ -1,0 +1,10 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1584.654s, table=0, n_packets=13, n_bytes=1341, priority=20,tcp,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.4,tp_src=40110,tp_dst=5201 actions=output:2
+ cookie=0x0, duration=1584.622s, table=0, n_packets=27195, n_bytes=124712843, priority=20,tcp,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.4,tp_src=40116,tp_dst=5201 actions=output:2
+ cookie=0x0, duration=809.828s, table=0, n_packets=13, n_bytes=1350, priority=20,tcp,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.4,tp_src=36458,tp_dst=5201 actions=output:2
+ cookie=0x0, duration=809.794s, table=0, n_packets=43167, n_bytes=64318830, priority=30,udp,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.4,tp_src=59875,tp_dst=5201 actions=output:2
+ cookie=0x0, duration=1724.372s, table=0, n_packets=43758, n_bytes=2890894, priority=1,in_port=2,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x0, duration=1724.364s, table=0, n_packets=5, n_bytes=378, priority=1,in_port=1,dl_dst=00:00:00:00:00:03 actions=output:2
+ cookie=0x0, duration=1724.302s, table=0, n_packets=7, n_bytes=518, priority=1,in_port=2,dl_dst=00:00:00:00:00:02 actions=output:1
+ cookie=0x0, duration=804.556s, table=0, n_packets=54904, n_bytes=185331248, priority=1,in_port=1,dl_dst=00:00:00:00:00:04 actions=output:2
+ cookie=0x0, duration=1849.079s, table=0, n_packets=38, n_bytes=2452, priority=0 actions=CONTROLLER:65535

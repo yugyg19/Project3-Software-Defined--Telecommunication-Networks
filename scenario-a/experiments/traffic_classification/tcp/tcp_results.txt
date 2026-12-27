@@ -1,0 +1,19 @@
+PHASE 10 - TCP TRAFFIC CLASSIFICATION
+
+Source IP: 10.0.0.1
+Destination IP: 10.0.0.4
+Destination Port: 5201
+Protocol: TCP
+Test Duration: 10 seconds
+
+Latest verified TCP test:
+Sender Throughput: 101 Mbps
+Receiver Throughput: 95.0 Mbps
+TCP Retransmissions: 1
+
+Classification:
+s1: Successful
+s2: Successful
+s3: Successful
+
+OpenFlow Priority: 20

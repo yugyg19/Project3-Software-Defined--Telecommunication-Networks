@@ -1,0 +1,12 @@
+Metric,Value
+PCAP file,udp_50mbps.pcap
+Total captured packets,25000
+UDP packets,25000
+TCP packets,0
+Other packets,0
+Total captured bytes,3199836
+Unique source IPs,2
+Unique destination IPs,2
+Most common packet size (bytes),128
+Most common UDP source port,51701
+Most common UDP destination port,5201

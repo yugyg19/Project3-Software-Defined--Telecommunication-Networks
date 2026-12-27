@@ -1,0 +1,23 @@
+PHASE 10 - UDP TRAFFIC CLASSIFICATION
+
+Source IP: 10.0.0.1
+Destination IP: 10.0.0.4
+Destination Port: 5201
+Protocol: UDP
+Test Duration: 10 seconds
+Target Bitrate: 50 Mbps
+
+Latest verified UDP test:
+Sender Throughput: 50.0 Mbps
+Receiver Throughput: 50.0 Mbps
+Jitter: 0.017 ms
+Datagrams Lost: 0
+Total Datagrams: 43167
+Packet Loss: 0%
+
+Classification:
+s1: Successful
+s2: Successful
+s3: Successful
+
+OpenFlow Priority: 30
